@@ -2,9 +2,8 @@ import streamlit as st
 
 st.set_page_config(page_title="MafuthaFashion Shop 👑", page_icon="👑", layout="wide")
 
-# --- YOUR LINKS ---
-YOUR_TEMU_LINK = "https://temu.to/k/eb33uu1hyvv"
-WHATSAPP_NUMBER = "27761156354"  # 0761156354 - MafuthaFashion
+# --- WHATSAPP ---
+WHATSAPP_NUMBER = "27761156354"
 WHATSAPP_LINK = f"https://wa.me/{WHATSAPP_NUMBER}?text=Hi%20MafuthaFashion!%20I%20want%20help%20with%20size%20/%20order%20please!"
 
 # --- STYLE - BIG + ATTRACTIVE ---
@@ -24,59 +23,53 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# --- HERO ---
 st.markdown("""
 <div class="hero">
     <h1>👑 MafuthaFashion Shop 👑</h1>
     <h2>🔥 MEGA SALE - UP TO 70% OFF! 🔥</h2>
     <p style="font-size:20px;">LOOK GOOD • FEEL CONFIDENT • BE YOU ✨</p>
-    <p style="font-size:18px;">I Picked The BEST 14 Categories For YOU - No More Scrolling 100M Products!</p>
+    <p style="font-size:18px;">I Picked The BEST 14 Categories For YOU!</p>
     <p style="background:white; color:black; display:inline-block; padding:10px 20px; border-radius:30px; font-weight:bold;">💬 Need Help With Size? WhatsApp Me - I Reply!</p>
 </div>
 """, unsafe_allow_html=True)
 st.write("")
 
-# --- WHATSAPP BUTTON - YOUR SUPERPOWER! ---
 st.link_button("💬 WHATSAPP ME - 076 115 6354 - Ask For Size / Help! (I Reply Fast!)", WHATSAPP_LINK, use_container_width=True)
 st.write("")
 
-# --- WHY MAFUTHA? - WHY CHOOSE US OVER TEMU? ---
 st.markdown("""
 <div class="why-box">
     <h3>🤔 Why Buy From MafuthaFashion & Not Straight To Temu?</h3>
     <p><b>1. 👑 I Picked For YOU:</b> Temu has 100M products - Confusing! I picked only BEST 14 for SA!</p>
     <p><b>2. 🇿🇦 SA Size Help:</b> Temu sizes are small! WhatsApp me - I tell you "Order 1 size up!"</p>
-    <p><b>3. 💃 Full Outfits:</b> I make combos - Hoodie + Pants + Hat = Full Look R467!</p>
+    <p><b>3. 💃 Full Outfits:</b> I make combos - Hoodie + Pants + Hat = Full Look!</p>
     <p><b>4. 📱 Real Person:</b> Temu = Robot. Me = Sbusiso from Makhado - I reply on WhatsApp!</p>
-    <p><b>5. 🎥 TikTok Try-On:</b> I show you how it looks on REAL SA body, not Chinese model!</p>
 </div>
 """, unsafe_allow_html=True)
 st.write("")
 
-# --- TOP BAR ---
 c1,c2,c3,c4 = st.columns(4)
 c1.metric("👗 Categories", "14")
 c2.metric("⭐ Rating", "4.9/5")
 c3.metric("🚚 Delivery", "2-4 Days")
 c4.metric("💬 WhatsApp", "Fast Reply")
 
-# --- 14 CATEGORIES - YOUR LINKS + YOUR CODE! ---
-# Each category goes to Temu via YOUR invite link - You earn!
+# --- YOUR 14 LINKS - EXACTLY AS YOU GAVE ME! ---
 categories = [
-    {"name": "Women's Jewelry - Earrings, Necklaces", "price": 99, "old": 299, "emoji": "💎", "tag": "🔥 BEST SELLER", "why": "Earrings under R99 - For Church + Party!"},
-    {"name": "Women's Dresses - Summer + Party", "price": 149, "old": 450, "emoji": "👗", "tag": "✨ TRENDING", "why": "Dresses for SA Summer - Light, not too thick!"},
-    {"name": "Home Decor - Room Makeover", "price": 129, "old": 399, "emoji": "🏠", "tag": "📱 TIKTOK VIRAL", "why": "Make your room look like TikTok room!"},
-    {"name": "Phone Cases - iPhone + Samsung", "price": 89, "old": 199, "emoji": "📱", "tag": "💰 UNDER R100", "why": "Cute cases - Protect your phone in style!"},
-    {"name": "Women's Sweaters - Warm + Cute", "price": 179, "old": 499, "emoji": "🧶", "tag": "❄️ WINTER READY", "why": "For Winter in Limpopo - Warm + Stylish!"},
-    {"name": "Women's Coats / Jackets", "price": 249, "old": 699, "emoji": "🧥", "tag": "👑 MAFUTHA PICK", "why": "For June Cold - Still look good!"},
-    {"name": "Women's T-Shirts - Oversized", "price": 119, "old": 299, "emoji": "👕", "tag": "🔥 AMAPIANO LOOK", "why": "Oversized Tees - Amapiano + Streetwear!"},
-    {"name": "Bedding - Soft + Cozy", "price": 199, "old": 599, "emoji": "🛏️", "tag": "😴 SLEEP LIKE QUEEN", "why": "Soft bedding - Sleep like a Queen!"},
-    {"name": "Wigs / Hair - Natural Look", "price": 299, "old": 899, "emoji": "💇‍♀️", "tag": "🇿🇦 SA FAVOURITE", "why": "Wigs that look natural - SA girls love!"},
-    {"name": "Women's Pants - Wide-Leg", "price": 189, "old": 599, "emoji": "👖", "tag": "✨ TRENDING", "why": "Wide-Leg Pants - No need to iron!"},
-    {"name": "Girls Dresses - Cute + Cheap", "price": 99, "old": 299, "emoji": "👧", "tag": "💖 FOR YOUR DAUGHTER", "why": "For your daughter - Cute + Cheap!"},
-    {"name": "Women's Blouses - Work + Smart", "price": 139, "old": 399, "emoji": "👚", "tag": "💼 WORK READY", "why": "For Work - Smart + Cheap!"},
-    {"name": "Tablet / Laptop Accessories", "price": 149, "old": 399, "emoji": "💻", "tag": "🎓 FOR STUDENTS", "why": "For Students - Cheap + Useful!"},
-    {"name": "Men's T-Shirts - Streetwear", "price": 129, "old": 299, "emoji": "👔", "tag": "🔥 FOR BOYFRIEND", "why": "For Boyfriend / Brother - Streetwear!"},
+    {"name": "1. Women's Jewelry - Earrings, Necklaces", "price": 99, "old": 299, "emoji": "💎", "tag": "🔥 BEST SELLER", "why": "Earrings under R99 - For Church + Party!", "link": "https://www.temu.com/za/womens-jewelry-o3-426.html"},
+    {"name": "2. Women's Dresses - Summer + Party", "price": 149, "old": 450, "emoji": "👗", "tag": "✨ TRENDING", "why": "Dresses for SA Summer - Light, not too thick!", "link": "https://www.temu.com/za/womens-dresses-o3-31.html"},
+    {"name": "3. Home Decor - Room Makeover", "price": 129, "old": 399, "emoji": "🏠", "tag": "📱 TIKTOK VIRAL", "why": "Make your room look like TikTok room!", "link": "https://www.temu.com/za/home-decor-products-o3-751.html"},
+    {"name": "4. Phone Cases - iPhone + Samsung", "price": 89, "old": 199, "emoji": "📱", "tag": "💰 UNDER R100", "why": "Cute cases - Protect your phone in style!", "link": "https://www.temu.com/za/cases-holsters-sleeves-o3-2642.html"},
+    {"name": "5. Women's Sweaters - Warm + Cute", "price": 179, "old": 499, "emoji": "🧶", "tag": "❄️ WINTER READY", "why": "For Winter in Limpopo - Warm + Stylish!", "link": "https://www.temu.com/za/womens-sweaters-o3-840.html"},
+    {"name": "6. Women's Coats / Jackets", "price": 249, "old": 699, "emoji": "🧥", "tag": "👑 MAFUTHA PICK", "why": "For June Cold - Still look good!", "link": "https://www.temu.com/za/womens-coats-jackets-o3-721.html"},
+    {"name": "7. Women's T-Shirts - Oversized", "price": 119, "old": 299, "emoji": "👕", "tag": "🔥 AMAPIANO LOOK", "why": "Oversized Tees - Amapiano + Streetwear!", "link": "https://www.temu.com/za/womens-t-shirt-o3-1891.html"},
+    {"name": "8. Bedding - Soft + Cozy", "price": 199, "old": 599, "emoji": "🛏️", "tag": "😴 SLEEP LIKE QUEEN", "why": "Soft bedding - Sleep like a Queen!", "link": "https://www.temu.com/za/bedding-o3-737.html"},
+    {"name": "9. Wigs / Hair - Natural Look", "price": 299, "old": 899, "emoji": "💇‍♀️", "tag": "🇿🇦 SA FAVOURITE", "why": "Wigs that look natural - SA girls love!", "link": "https://www.temu.com/za/wigs-hair-extensions-o3-848.html"},
+    {"name": "10. Women's Pants - Wide-Leg", "price": 189, "old": 599, "emoji": "👖", "tag": "✨ TRENDING", "why": "Wide-Leg Pants - No need to iron!", "link": "https://www.temu.com/za/womens-pants-o3-30.html"},
+    {"name": "11. Girls Dresses - Cute + Cheap", "price": 99, "old": 299, "emoji": "👧", "tag": "💖 FOR YOUR DAUGHTER", "why": "For your daughter - Cute + Cheap!", "link": "https://www.temu.com/za/girls-dresses-o3-1084.html"},
+    {"name": "12. Women's Blouses - Work + Smart", "price": 139, "old": 399, "emoji": "👚", "tag": "💼 WORK READY", "why": "For Work - Smart + Cheap!", "link": "https://www.temu.com/za/womens-blouses-shirts-o3-29.html"},
+    {"name": "13. Tablet / Laptop Accessories", "price": 149, "old": 399, "emoji": "💻", "tag": "🎓 FOR STUDENTS", "why": "For Students - Cheap + Useful!", "link": "https://www.temu.com/za/tablets-laptops-accessories-o3-2872.html"},
+    {"name": "14. Men's T-Shirts - Streetwear", "price": 129, "old": 299, "emoji": "👔", "tag": "🔥 FOR BOYFRIEND", "why": "For Boyfriend / Brother - Streetwear!", "link": "https://www.temu.com/za/mens-t-shirts-o3-952.html"},
 ]
 
 search = st.text_input("🔍 Search MafuthaFashion... Dress? Wig? Hoodie?")
@@ -98,7 +91,7 @@ for p in categories:
     """, unsafe_allow_html=True)
     col_a, col_b = st.columns(2)
     with col_a:
-        st.link_button(f"🛍️ SHOP NOW - From R{p['price']} 👑", YOUR_TEMU_LINK, use_container_width=True)
+        st.link_button(f"🛍️ SHOP NOW - From R{p['price']} 👑", p["link"], use_container_width=True)
     with col_b:
         st.link_button(f"💬 WHATSAPP - Ask Size?", WHATSAPP_LINK, use_container_width=True)
     st.write("")
