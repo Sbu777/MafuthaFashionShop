@@ -73,7 +73,60 @@ categories = [
 ]
 
 search = st.text_input("🔍 Search MafuthaFashion... Dress? Wig? Hoodie?")
+# --- COMBOS - MAFUTHA SPECIAL! ---
+st.markdown("## 👑 MafuthaFashion COMBOS - Full Look, 1 Click! 👑")
+st.markdown("Why buy 1 item when you can get FULL LOOK? I picked the combo for you!")
 
+# COMBO 1
+st.markdown("""
+<div style="background: linear-gradient(135deg, #ff0066, #ffcc00); padding: 20px; border-radius: 25px; text-align: center; color: white;">
+    <h2>🔥 COMBO 1: AMAPIANO LOOK - Only R407!</h2>
+    <p style="font-size: 20px;">👕 Oversized Tee R119 + 👖 Wide-Leg Pants R189 + 🧢 Hat R99</p>
+    <p>Was R507 - YOU SAVE R100!</p>
+</div>
+""", unsafe_allow_html=True)
+c1,c2,c3 = st.columns(3)
+with c1:
+    st.link_button("👕 Get Tee - R119", "https://www.temu.com/za/womens-t-shirt-o3-1891.html", use_container_width=True)
+with c2:
+    st.link_button("👖 Get Pants - R189", "https://www.temu.com/za/womens-pants-o3-30.html", use_container_width=True)
+with c3:
+    st.link_button("🧢 Get Hat - R99", "https://www.temu.com/za/womens-jewelry-o3-426.html", use_container_width=True)
+st.write("")
+
+# COMBO 2
+st.markdown("""
+<div style="background: linear-gradient(135deg, #000000, #ff0066); padding: 20px; border-radius: 25px; text-align: center; color: white;">
+    <h2>⛪ COMBO 2: CHURCH LOOK - Only R387!</h2>
+    <p style="font-size: 20px;">👗 Dress R149 + 💎 Earrings R99 + 👚 Blouse R139</p>
+    <p>Was R487 - YOU SAVE R100!</p>
+</div>
+""", unsafe_allow_html=True)
+c1,c2,c3 = st.columns(3)
+with c1:
+    st.link_button("👗 Get Dress - R149", "https://www.temu.com/za/womens-dresses-o3-31.html", use_container_width=True)
+with c2:
+    st.link_button("💎 Get Earrings - R99", "https://www.temu.com/za/womens-jewelry-o3-426.html", use_container_width=True)
+with c3:
+    st.link_button("👚 Get Blouse - R139", "https://www.temu.com/za/womens-blouses-shirts-o3-29.html", use_container_width=True)
+st.write("")
+
+# COMBO 3
+st.markdown("""
+<div style="background: linear-gradient(135deg, #0000ff, #00ccff); padding: 20px; border-radius: 25px; text-align: center; color: white;">
+    <h2>❄️ COMBO 3: WINTER LOOK - Only R617!</h2>
+    <p style="font-size: 20px;">🧶 Sweater R179 + 🧥 Coat R249 + 👖 Pants R189</p>
+    <p>Was R717 - YOU SAVE R100!</p>
+</div>
+""", unsafe_allow_html=True)
+c1,c2,c3 = st.columns(3)
+with c1:
+    st.link_button("🧶 Get Sweater - R179", "https://www.temu.com/za/womens-sweaters-o3-840.html", use_container_width=True)
+with c2:
+    st.link_button("🧥 Get Coat - R249", "https://www.temu.com/za/womens-coats-jackets-o3-721.html", use_container_width=True)
+with c3:
+    st.link_button("👖 Get Pants - R189", "https://www.temu.com/za/womens-pants-o3-30.html", use_container_width=True)
+st.write("")
 for p in categories:
     if search.lower() not in p["name"].lower():
         continue
