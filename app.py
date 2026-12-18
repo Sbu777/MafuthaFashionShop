@@ -2,8 +2,9 @@ import streamlit as st
 
 st.set_page_config(page_title="MafuthaFashion Shop 👑", page_icon="👑", layout="wide")
 
-# --- YOUR LINK - AS YOU SAID! ---
-YOUR_LINK = "https://www.temu.com/affiliate_account_activity.html?_x_ads_csite=pc_bottom_union"
+# --- YOUR CORRECT LINK - FINALLY! - For Customers! ---
+YOUR_LINK = "https://temu.to/k/eb33uu1hyvv"
+YOUR_SHEIN_LINK = "https://www.shein.com/"
 
 # --- BIG + ATTRACTIVE STYLE ---
 st.markdown("""
@@ -33,7 +34,6 @@ st.markdown("""
 """, unsafe_allow_html=True)
 st.write("")
 
-# --- TRUST BAR ---
 c1,c2,c3,c4 = st.columns(4)
 c1.metric("🔥 SOLD", "2,500+")
 c2.metric("⭐ RATING", "4.9/5")
@@ -42,17 +42,17 @@ c4.metric("💰 FROM", "Only R99!")
 
 products = [
     {"name": "Oversized Hoodie - Beige / Black", "price": 179, "old": 499, "emoji": "🧥", "tag": "🔥 BEST SELLER - 500+ Sold!"},
-    {"name": "Chiffon Midi Dress Floral", "price": 149, "old": 450, "store": "SHEIN", "emoji": "👗", "tag": "✨ NEW - TRENDING!"},
-    {"name": "Crossbody Chest Bag", "price": 199, "old": 450, "store": "Temu", "emoji": "🎒", "tag": "📱 VIRAL ON TIKTOK!"},
-    {"name": "Wide-Leg Linen Pants", "price": 189, "old": 599, "store": "SHEIN", "emoji": "👖", "tag": "👑 MAFUTHA PICK!"},
-    {"name": "Bucket Hat Satin-Lined", "price": 99, "old": 299, "store": "Temu", "emoji": "🧢", "tag": "💰 UNDER R100!"},
-    {"name": "Maxi Dress Puff Sleeve", "price": 199, "old": 499, "store": "SHEIN", "emoji": "👗", "tag": "💃 PARTY READY!"},
-    {"name": "Cargo Shorts Men", "price": 129, "old": 299, "store": "Temu", "emoji": "🩳", "tag": "🔥 HOT SALE!"},
-    {"name": "Heavyweight Tee Oversized", "price": 199, "old": 699, "store": "SHEIN", "emoji": "👕", "tag": "⭐ PREMIUM!"},
-    {"name": "Pleated Skirt Black", "price": 159, "old": 450, "store": "SHEIN", "emoji": "👗", "tag": "✨ TRENDING!"},
-    {"name": "Faux Leather Tote Bag", "price": 229, "old": 650, "store": "SHEIN", "emoji": "👜", "tag": "💎 LUXURY LOOK!"},
-    {"name": "Satin Bonnet + Edge Brush Set", "price": 99, "old": 250, "store": "Temu", "emoji": "👑", "tag": "🇿🇦 SA FAVOURITE!"},
-    {"name": "Chunky Sneakers White", "price": 299, "old": 899, "store": "Temu", "emoji": "👟", "tag": "🔥 1000+ Sold!"},
+    {"name": "Chiffon Midi Dress Floral", "price": 149, "old": 450, "emoji": "👗", "tag": "✨ NEW - TRENDING!"},
+    {"name": "Crossbody Chest Bag", "price": 199, "old": 450, "emoji": "🎒", "tag": "📱 VIRAL ON TIKTOK!"},
+    {"name": "Wide-Leg Linen Pants", "price": 189, "old": 599, "emoji": "👖", "tag": "👑 MAFUTHA PICK!"},
+    {"name": "Bucket Hat Satin-Lined", "price": 99, "old": 299, "emoji": "🧢", "tag": "💰 UNDER R100!"},
+    {"name": "Maxi Dress Puff Sleeve", "price": 199, "old": 499, "emoji": "👗", "tag": "💃 PARTY READY!"},
+    {"name": "Cargo Shorts Men", "price": 129, "old": 299, "emoji": "🩳", "tag": "🔥 HOT SALE!"},
+    {"name": "Heavyweight Tee Oversized", "price": 199, "old": 699, "emoji": "👕", "tag": "⭐ PREMIUM!"},
+    {"name": "Pleated Skirt Black", "price": 159, "old": 450, "emoji": "👗", "tag": "✨ TRENDING!"},
+    {"name": "Faux Leather Tote Bag", "price": 229, "old": 650, "emoji": "👜", "tag": "💎 LUXURY LOOK!"},
+    {"name": "Satin Bonnet + Edge Brush Set", "price": 99, "old": 250, "emoji": "👑", "tag": "🇿🇦 SA FAVOURITE!"},
+    {"name": "Chunky Sneakers White", "price": 299, "old": 899, "emoji": "👟", "tag": "🔥 1000+ Sold!"},
 ]
 
 search = st.text_input("🔍 Search MafuthaFashion... Hoodie? Dress? Bag?")
